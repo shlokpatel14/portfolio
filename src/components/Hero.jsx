@@ -32,7 +32,7 @@ export default function Hero() {
               <button className="primary">View Projects</button>
             </a>
 
-            <a href="public/certificates/resume.pdf" download>
+            <a href="./public/certificates/resume.pdf" download>
                 <button className="secondary">Download Resume</button>
             </a>
           </div>
